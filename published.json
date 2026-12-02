@@ -55,5 +55,12 @@
       },
       "replacedAt": "2026-11-19T15:56:12.784Z"
     }
-  ]
+  ],
+  "define": {
+    "uri": "at://did:plc:6vxjigxrqizmbo56gojxico3/games.atmosphere.define/cosmic-junkyard",
+    "cid": "bafyreigsnrkr5ns7i5icodhmfs7khoyik3uxynk7ls6o34te7zyp4orwti",
+    "cover": "bafkreielpngs7flb6vjzihwrxn5eugqox6blsw5ugbbrlzbkw6e4geikma",
+    "icon": "bafkreib3c65jnikbr5qihwa4ptm2af2d6vmqfifwnrq4cgvtbnfeqrd6n4",
+    "publishedAt": "2026-12-02T14:49:34.252Z"
+  }
 }
